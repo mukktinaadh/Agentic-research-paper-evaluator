@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+
+agentic_research_evaluator/.cache/
+evaluation_output/
+evaluation_output_refactor/
